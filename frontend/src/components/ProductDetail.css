@@ -1,0 +1,33 @@
+.product-detail-page { max-width: 720px; margin: 0 auto; }
+
+.detail-image {
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.detail-body h2   { font-size: 1.7rem; margin-bottom: 0.4rem; }
+.detail-price     { font-size: 1.5rem; font-weight: 700; color: #4361ee; margin-bottom: 0.6rem; }
+.detail-desc      { color: #555; line-height: 1.7; margin-bottom: 1rem; }
+
+.detail-meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.meta-item { color: #555; font-size: 0.9rem; }
+
+.detail-date  { color: #bbb; font-size: 0.78rem; margin-bottom: 1.5rem; }
+
+.detail-actions {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.edit-form h2 { margin-bottom: 1.2rem; }
